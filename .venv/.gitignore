@@ -1,0 +1,19 @@
+# Віртуальне оточення
+chabann1/
+.venv/
+
+# Папки venv 
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# IDE 
+.vscode/
+
+# Docker & Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
